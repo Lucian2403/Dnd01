@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 7:25 AM alone in locked examination room. Lucio collected one cork-stoppered vial of unknown black liquid, wiped palm, returned original bottle to cabinet. Notebook returned; locked box and copper instrument unexamined. No concealment yet. Examination 8 AM. Await Lucio action. Purse737GP9SP4CP.
+**PAUSED:** Approx 7:35 AM alone in locked examination room. Second search finds stained leather apron, burial order for Edric Marren at noon today to eastern burial ground, narrow ventilation opening behind cabinet passable in fume form, locked apparently lead-lined box with shifting contents. Nothing newly taken or opened. Black liquid vial pocketed. No footsteps heard, no concealment yet. Examination 8 AM. Await Lucio action. Purse737GP9SP4CP.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -130,3 +130,6 @@ Lucio searched for a small container to take samples. Found four empty clean gla
 
 ## Black liquid sample collected
 Lucio confirmed taking sample. Filled one small glass vial with black liquid, sealed with cork, wiped palm clean, returned original bottle to cabinet and pocketed sample. Original bottle left in place, no obvious disturbance. Three empty vials remain. New inventory: one cork-stoppered vial of unknown black liquid. No effect from earlier skin exposure observed; no HP or currency change. Approximately 7:25 AM, examination 8 AM. Lucio alone in locked examination room, not yet concealed. Notebook returned; locked box and copper instrument remain unexamined. Purse737GP9SP4CP. Await action.
+
+## Thorough second search of examination room
+Lucio requested a more thorough search. Spent another ten minutes checking beneath table, behind cabinet and under chairs. Found leather apron hanging behind cabinet, two black stains inside near chest; folded burial order tucked between cabinet and wall authorising removal of Edric Marren's body at noon today to eastern burial ground; narrow ventilation opening near ceiling behind cabinet leading into stone passage about four inches wide, physically passable in established fume/shadow form. Destination of passage beyond visible section unknown. Examined locked wooden box more closely: small keyhole, appears lead-lined, something shifts inside when gently tilted; contents and nature unknown. No objects newly collected, box still locked, no power used, no footsteps heard. Approximately 7:35 AM, scheduled examination 8 AM. Lucio alone inside locked room, prior black-liquid vial safely pocketed, purse737GP9SP4CP and other resources unchanged. Await player action.
