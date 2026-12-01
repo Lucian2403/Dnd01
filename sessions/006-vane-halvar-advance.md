@@ -165,3 +165,6 @@ Lucio read bottle labels without removing bottles, opened then closed glass cabi
 
 ## Black liquid — first direct observation
 Lucio returned notebook beneath washbasin, took one of three unlabelled black-liquid bottles, removed stopper, smelled faint burnt-oil odor and poured one drop onto palm. Drop felt markedly colder than bottle, moved toward shadow cast by fingers even when hand tilted opposite direction. No pain, irritation, loss of sensation or movement; no damage or condition adjudicated. Bottle open in Lucio's possession, drop on palm, two other unlabeled bottles remain in cabinet. Contents, purpose and mechanism unknown; no assumed connection to mirror or horizon plots. Approx 7:20–7:25 AM, examination 8 AM. Alone in locked room; no concealment or resource change. Await action.
+
+## Empty sample vials located
+Lucio searched for a small container to take samples. Found four empty clean glass vials with cork stoppers on bottom shelf of medical cabinet, each approximately little-finger length, pocket-sized. A small black liquid sample could be taken without noticeable reduction in original bottle. No vial or sample taken yet; open black-liquid bottle still in hand, drop on palm beneath fingers last observed. No other resource changes or time jump. Await action.
