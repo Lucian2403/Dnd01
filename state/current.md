@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 7:20–7:25 AM alone in locked examination room. Lucio holds open black-liquid bottle, cold drop on palm. Found four empty cork-stoppered glass sample vials on cabinet bottom shelf; none taken or filled yet. Examination 8 AM. Await Lucio action. Purse737GP9SP4CP.
+**PAUSED:** Approx 7:25 AM alone in locked examination room. Lucio collected one cork-stoppered vial of unknown black liquid, wiped palm, returned original bottle to cabinet. Notebook returned; locked box and copper instrument unexamined. No concealment yet. Examination 8 AM. Await Lucio action. Purse737GP9SP4CP.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -127,3 +127,6 @@ Lucio returned notebook beneath washbasin, took one of three unlabelled black-li
 
 ## Empty sample vials located
 Lucio searched for a small container to take samples. Found four empty clean glass vials with cork stoppers on bottom shelf of medical cabinet, each approximately little-finger length, pocket-sized. A small black liquid sample could be taken without noticeable reduction in original bottle. No vial or sample taken yet; open black-liquid bottle still in hand, drop on palm beneath fingers last observed. No other resource changes or time jump. Await action.
+
+## Black liquid sample collected
+Lucio confirmed taking sample. Filled one small glass vial with black liquid, sealed with cork, wiped palm clean, returned original bottle to cabinet and pocketed sample. Original bottle left in place, no obvious disturbance. Three empty vials remain. New inventory: one cork-stoppered vial of unknown black liquid. No effect from earlier skin exposure observed; no HP or currency change. Approximately 7:25 AM, examination 8 AM. Lucio alone in locked examination room, not yet concealed. Notebook returned; locked box and copper instrument remain unexamined. Purse737GP9SP4CP. Await action.
