@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approximately 1 AM inside dye-house. Vane proposed meeting here 7 AM, Halvar showing examination room, Lucio observing hidden and following any displaced Marren shadow, Vane waiting outside archive, Halvar warning other five after Marren taken downstairs, regroup here afterwards. Marren examination 8 AM. Lucio has not accepted or departed. Await player action. Purse737GP9SP4CP.
+**PAUSED:** Approximately 1 AM, Lucio alone in dye-house after dismissing Vane and Halvar until morning. Both left; Halvar took register, Vane slate. Vane offered use of dye-house and blanket in back room. Lantern burning on bench. Rendezvous 7 AM, examination 8 AM. No rest declared or time skip. Await Lucio action. Purse737GP9SP4CP.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -100,3 +100,6 @@ Lucio asked Halvar his role in the operation. Halvar said he arranges examinatio
 
 ## Vane proposes morning observation plan
 Lucio asked Vane to share his whole plan for the morning. Vane proposed meeting at dye-house at 7 AM, Halvar showing them examination room beneath archive, Lucio finding a hiding place inside, Vane waiting outside building because Merat knows Edrin's face. Halvar to continue ordinary duties and warn other five once Marren is downstairs; Halvar nodded. Vane asked Lucio to observe Merat's examination and if Marren dies and shadow leaves body, follow it to learn whether deliberate transfer occurs, then regroup at dye-house. Plan is Vane's proposal only, Lucio has not accepted, moved, rested or agreed to any additional contract. Approximately 1 AM, all three present, examination scheduled 8 AM. Purse737GP9SP4CP, resources unchanged. Await player decision.
+
+## Morning rendezvous agreed; alone in dye-house
+Following OOC recap, Halvar picked up lamp and said he wished to go home to wife, Vane proposed seven here. Lucio dismissed both, saying to see them in morning. Halvar picked up death register, confirmed seven, left. Vane offered Lucio permission to sleep in dye-house, said blanket in back room, pocketed slate and left, intending to return in morning. Lucio alone in dye-house, lantern burning on bench; no rest declared, no player movement or time skip. Halvar last holds register, lamp and ledger key; Vane slate and separate vault key. Morning rendezvous 7 AM, examination 8 AM. Approximately 1 AM now. Purse737GP9SP4CP, HP25/25 and all other resources unchanged. Await player action.
