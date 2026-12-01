@@ -107,3 +107,6 @@ Lucio told Vane he likes him despite considering him naive and stupid, expressed
 
 ## Alias disclosed to Vane
 Lucio told Vane, "You can name me Vortex... yeah.. Vortex... I like it." Vane repeated Vortex, remarked that he takes it Lucio's parents did not choose it, put the gifted coins in his pouch and accepted the name. Vane now knows the alias Vortex only; he does not know the true name Lucio. Halvar absent and did not hear the exchange. No change to actual character name or resources. Purse737GP9SP4CP, contract complete. Both remain inside dye-house awaiting Halvar.
+
+## Morning rendezvous — ready to leave
+Lucio got up still sleepy, drank a couple of sips from his water skin and considerably more from his ale skin, then opened dye-house door. Both skins now partially consumed; exact volumes not established. Vane and Halvar present outside in ordinary clothes. Vane greeted Vortex; Halvar noticed ale pouch and asked about breakfast, Vane replied 'Apparently.' Halvar produced small brass key, said guards changed shifts and Merat usually arrives shortly before eight; proposed leaving now. Statements about guards/physician are Halvar's account. No departure, intoxication condition, rest recharge, new clue or expenditure other than drinks. Approximately 7 AM, examination 8 AM. Purse737GP9SP4CP, HP25/25, slots3/3, arrows16. Await player action.
