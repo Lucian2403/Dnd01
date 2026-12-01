@@ -57,3 +57,6 @@ Lucio safely angles shard toward Vane; reflection shows a different man about tw
 
 ## Current mirror status
 Lucio put shard safely in pocket after observing Vane's discrepant reflection; Vane admitted borrowed body but testimony not independent proof of a universal mirror rule. No skin contact, activation cost, new acquired power or use. Latest stop in [checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md).
+
+## New shadow lock manipulation; box opened
+Lucio deliberately shaped index finger into shadow form, extended thin strand into locked wooden box keyhole, reshaped to interior, felt metal parts, found and raised retaining lever, turned it and opened lock without damage. Successful new application of established partial transformation and precise shadow manipulation; no spell cost, injury or resource expenditure. Withdrew finger and lifted lid. Lead-lined box contains three pieces of black glass individually wrapped in linen, one resembling curved shard previously recovered from Adil's body, and small brass plate engraved 17. Resemblance is visual only, properties and meaning not established; no skin contact with glass, items not collected or unwrapped. Box open; original sample vial and own shard retained safely. Approx 7:35–7:40 AM, examination 8 AM. Alone in locked examination room. Await Lucio action. Purse737GP9SP4CP.
