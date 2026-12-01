@@ -7,4 +7,7 @@ Use current state for live facts; historical checkpoints do not reset it. Look u
 Keep the workflow invisible during play except necessary concise tool updates. Do not print checklists in the story. No automatic background-save claims.
 Latest explicit player directions override this file. The-Pall is a separate project.
 
-Handoff 2026-11-25: [CONTINUE](CONTINUE.md) and [live state](state/current.md) govern. Lucio now at canal wharf shortly after midnight; apparent Halvar ~60ft away; await action. Previous [dye-house checkpoint](checkpoints/2026-11-24-halvar-advance-paid.md) is historical.
+Handoff 2026-12-01: [live state](state/current.md) governs. Lucio inside dye-house around 1 AM, Vane's proposed morning observation plan awaits Lucio's response. Previous checkpoints are historical. Current live state takes precedence over older handoff descriptions.
+
+## DM-only background canon
+On startup privately read dm-private/horizon-plots.md. It contains permanent hidden canon and strict slow-burn integration rules supplied by player on 2026-12-01. Never summarize its contents in player-facing output. Keep its progression separate from live player-facing state; introduce nothing in the immediate continuation. Preserve current story and player agency. The folder is not an access-control boundary.
