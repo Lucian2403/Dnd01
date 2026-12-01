@@ -168,3 +168,6 @@ Lucio returned notebook beneath washbasin, took one of three unlabelled black-li
 
 ## Empty sample vials located
 Lucio searched for a small container to take samples. Found four empty clean glass vials with cork stoppers on bottom shelf of medical cabinet, each approximately little-finger length, pocket-sized. A small black liquid sample could be taken without noticeable reduction in original bottle. No vial or sample taken yet; open black-liquid bottle still in hand, drop on palm beneath fingers last observed. No other resource changes or time jump. Await action.
+
+## Black liquid sample collected
+Lucio confirmed taking sample. Filled one small glass vial with black liquid, sealed with cork, wiped palm clean, returned original bottle to cabinet and pocketed sample. Original bottle left in place, no obvious disturbance. Three empty vials remain. New inventory: one cork-stoppered vial of unknown black liquid. No effect from earlier skin exposure observed; no HP or currency change. Approximately 7:25 AM, examination 8 AM. Lucio alone in locked examination room, not yet concealed. Notebook returned; locked box and copper instrument remain unexamined. Purse737GP9SP4CP. Await action.
