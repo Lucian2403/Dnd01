@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approximately 7 AM in dye-house back room after nearly six hours uninterrupted sleep (not full long rest). Vane knocks at door, identifies himself and calls Vortex. Lucio has not responded; Halvar arrival not established. Examination at 8 AM. Purse737GP9SP4CP and resources unchanged. Await Lucio action.
+**PAUSED:** Approximately 7 AM at dye-house door. Lucio drank water and more ale (both skins partially consumed), opened door to Vane and Halvar. Halvar says guard shift changed and Merat usually arrives shortly before 8 AM; ready to leave. No departure yet. Await Lucio action. Purse737GP9SP4CP.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -106,3 +106,6 @@ Following OOC recap, Halvar picked up lamp and said he wished to go home to wife
 
 ## Overnight sleep and morning arrival
 Lucio declared he was tired and went to sleep. He used the blanket in the back room, extinguished the lantern, slept uninterrupted for nearly six hours from approximately 1 AM until approximately 7 AM. Vane knocked on dye-house door and identified himself, addressing Lucio by disclosed alias Vortex. Lucio has not opened door or otherwise responded; Halvar's arrival not established. Marren examination scheduled 8 AM. Six hours is not a complete standard eight-hour long rest; short-rest benefits available, no hit dice spent, no long-rest recharge. HP25/25, AC15, level1 slots3/3, Lucky1/2, free Hunter's Mark2/2, Dreadful Strike2/2, Heroic Inspiration1, HD3d10, arrows16, purse737GP9SP4CP unchanged. No new powers or clues. Await player action.
+
+## Morning rendezvous — ready to leave
+Lucio got up still sleepy, drank a couple of sips from his water skin and considerably more from his ale skin, then opened dye-house door. Both skins now partially consumed; exact volumes not established. Vane and Halvar present outside in ordinary clothes. Vane greeted Vortex; Halvar noticed ale pouch and asked about breakfast, Vane replied 'Apparently.' Halvar produced small brass key, said guards changed shifts and Merat usually arrives shortly before eight; proposed leaving now. Statements about guards/physician are Halvar's account. No departure, intoxication condition, rest recharge, new clue or expenditure other than drinks. Approximately 7 AM, examination 8 AM. Purse737GP9SP4CP, HP25/25, slots3/3, arrows16. Await player action.
