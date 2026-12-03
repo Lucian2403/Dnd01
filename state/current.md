@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 8:55 AM inside dye-house. Lucio instructed Marren to arrange Ressan at home in three hours for questioning by Lucio and Vane. Marren proposes noon private discussion, asks how to notify Lucio if Ressan refuses; still by door, not departed. Vane asks whether Lucio intends killing Ressan, wants answers first. Halvar absent. Await Lucio. Purse737GP9SP4CP.
+**PAUSED:** Approx 8:55 AM inside dye-house. Marren in Merat's body departed to arrange noon meeting with Ressan at his house, will report outcome to Vane. Vane agreed to stay here for Marren/Halvar. Halvar missing. Meeting not confirmed. Lucio human, Vane seated. Await Lucio action. Purse737GP9SP4CP.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -208,3 +208,6 @@ Player corrected Vane's unsupported assertion that Lucio killed Merat: Lucio had
 
 ## Lucio proposes questioning Ressan at home
 Lucio instructed Marren, currently in Merat's body, to go to Ressan and arrange for him to be at his house in three hours, saying Lucio and Vane would come there to ask questions. Marren proposed requesting a private discussion of the morning examination, claims six years working under Ressan, expects probable agreement but no confirmation. Vane asks whether Lucio intends to kill Ressan, stating he wants answers first; this is a question, not an assertion of prior private acts. Marren stands by door, proposes noon and asks how to communicate refusal. Has not departed yet. Vane has not explicitly accepted accompanying Lucio. Halvar absent, whereabouts unknown. Approx 8:55 AM at dye-house, purse737GP9SP4CP, no resource changes. Await Lucio response.
+
+## Marren departs to arrange Ressan meeting
+Lucio instructed Marren to inform Vane if Ressan refuses noon meeting; Lucio will obtain information from either. Ordered Vane to remain at dye-house in case Halvar or Marren returns. Addressed Marren as Doctor Merat and insisted he maintain impersonation. Marren said he has known Merat for years but impersonation is different, intends to return before noon, then departed. Vane agreed to stay and ask Halvar to remain if he returns; expressed concern about Marren encountering someone who knows Merat better. Marren's success and return not established. Lucio human, Vane seated inside dye-house, Halvar absent. Approx 8:55 AM; proposed Ressan meeting noon, not confirmed. Purse737GP9SP4CP, resources unchanged. Await Lucio action.
