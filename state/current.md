@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 9:30 AM inside dye-house. Lucio clarified Dark Palm's allegiance is continuous service, not ordinary employment. Vane accepted expanded terms after consideration and addressed Vortex as master. No new training or power granted. Marren away arranging noon meeting, Halvar absent. Await Lucio action. Purse637GP9SP4CP.
+**PAUSED:** Approx 9:30 AM inside dye-house. Lucio instructed Dark Palm to improve himself and await, assess and test Halvar, then report whether worthy of Vortex's Touch. Vane agreed; no tests conducted, Touch unspecified. Halvar absent, Marren away arranging noon meeting. Await Lucio action. Purse637GP9SP4CP.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -229,3 +229,6 @@ Lucio ordered Vane to conceal his face around others to avoid recognition as Edr
 
 ## Dark Palm accepts expanded terms of allegiance
 Lucio corrected Vane's understanding of service, declaring that Dark Palm lives for Vortex, is his servant at all times, and that service is the price of present and future powers and riches. Vane initially showed surprise at the expanded terms, referred to the money and abilities received, considered the terms, then accepted Vortex's priority over his own affairs and addressed him as master. His commitment is expressed allegiance, not supernatural compulsion or a guarantee against future conflict. No new abilities bestowed, training begun or payments made. Vane remains in dye-house as instructed, Marren away arranging Ressan meeting, Halvar absent. Approximately 9:30 AM, purse637GP9SP4CP, other resources unchanged. Await player action.
+
+## Dark Palm tasked with assessing Halvar
+Lucio instructed Dark Palm to grow in intelligence, strength, cunning and ruthlessness, remain awaiting Halvar, assess him, put him to tests and report whether he is worthy of Vortex's Touch. Vane nodded, described Halvar as competent but fearful of losing his existing livelihood, said morning warning surprised him, intends to investigate motive and resolve under danger without disclosing possible reward. Vane has not conducted tests or reached judgment; the nature of the Touch is not specified or bestowed. Halvar absent, Marren away arranging proposed noon meeting. Lucio and Dark Palm remain inside dye-house at approx 9:30 AM, purse637GP9SP4CP, resources unchanged. Await player action.
