@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 8:40 AM in examination room. Lucio human, permanently destroyed displaced Merat with giant shadow hand. Alone with covered original Marren corpse. Marren alive in Merat's former body, headed toward dye-house, arrival unconfirmed. Await Lucio action. Purse737GP9SP4CP.
+**PAUSED:** Approx 8:45 AM at lower entrance of court archive. Lucio human, started fire downstairs, guards now responding and evacuating, exit open and clear. Lucio has not stepped outside. Full extent of damage and casualties unknown. Vane last known near old cooperage. Await Lucio action. Purse737GP9SP4CP.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -190,3 +190,6 @@ Lucio asked how many people are in Ressan's house right now and how many know wh
 
 ## Merat permanently destroyed
 Lucio told displaced Merat their conversation was over, insulted him, manifested a large shadow hand, seized Merat's separated shade and squeezed until it broke apart and disappeared entirely. Merat began to plead, was cut off. Merat is permanently dead; no surviving shade or remnant established. His original physical body remains occupied by Marren, who departed toward dye-house, arrival unconfirmed. Lucio human in examination room with covered original Marren corpse, no other witnesses present. No damage or resource cost assigned to Lucio. Approximately 8:40 AM, purse737GP9SP4CP. No further action or departure. Await player action.
+
+## Archive fire and evacuation
+Lucio deliberately smashed a burning lamp in examination room and smashed further lamps on his way up to lower entrance, intending to destroy building. Fire and smoke observed downstairs; extent of eventual damage, casualties and destruction of records not established. Guards noticed smoke; one initially asked what happened. On continuation a clerk reported people still downstairs, one guard went toward staircase, the other opened lower entrance wide and directed evacuation, moving aside to help clerk. Alarm bell heard from street; employees descending from upper floors, several coughing. Lucio remains human at lower entrance, exit clear, has not yet stepped outside or answered guard. Vane last known by old cooperage, current presence not confirmed. No damage or resource change to Lucio established. Approximately 8:45 AM, purse737GP9SP4CP. Await player action.
