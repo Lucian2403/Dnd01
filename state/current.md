@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 8:40 AM in examination room. Lucio human, alone with displaced Merat and Marren corpse. Merat says Ressan lives on Cypress Street in north Veyr opposite public baths, three floors, green door, two guards; private study second floor; expects Ressan at Third Court until noon. Unverified testimony. Await Lucio action. Purse737GP9SP4CP.
+**PAUSED:** Approx 8:40 AM in examination room. Lucio human, alone with displaced Merat and Marren corpse. Merat gave Ressan residence on Cypress Street, usual household staffing but no current occupancy, claims Ressan, himself and two unnamed court officers knew true purpose of examinations; Halvar not told transfers. Testimony unverified. Await Lucio action. Purse737GP9SP4CP.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -184,3 +184,6 @@ Lucio declined Merat's offer to show records, said he would burn them, demanded 
 
 ## Ressan's residence disclosed
 Lucio dismissed Merat's comments and asked where Ressan lives. Merat said northern side of Veyr, Cypress Street opposite public baths, three floors, green door, two guards outside; claims several visits, private study on second floor, expects Ressan at Third Court until noon unless plans changed. Address and routine are Merat's testimony, not independently verified. No movement, attack, or resource change. Lucio human, alone with Merat's displaced shadow and Marren's original corpse in examination room, approximately 8:40 AM. Purse737GP9SP4CP. Await player action.
+
+## Merat describes Ressan household and informed personnel
+Lucio asked how many people are in Ressan's house right now and how many know what is going on. Merat cannot give current occupancy; claims usual household two guards, housekeeper, cook, three servants, Ressan and wife. Says he has discussed experiments only with Ressan at house, does not think wife or servants know. Claims four people at archive knew true purpose: Ressan, Merat and two court officers; Halvar knew deaths but had not been told about transfers. This is testimony about prior knowledge, not exhaustive current knowledge or independently confirmed. Two officers not named. Lucio human, alone with displaced Merat and original Marren corpse, approx 8:40 AM, no movement/resource change. Purse737GP9SP4CP. Await player action.
