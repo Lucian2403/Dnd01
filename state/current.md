@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 9:30 AM inside dye-house. Lucio instructed Dark Palm to improve himself and await, assess and test Halvar, then report whether worthy of Vortex's Touch. Vane agreed; no tests conducted, Touch unspecified. Halvar absent, Marren away arranging noon meeting. Await Lucio action. Purse637GP9SP4CP.
+**PAUSED:** Approx 9:30 AM inside dye-house. Lucio designated it first headquarters and gave Dark Palm 50GP to furnish and equip it. Vane proposed lock, beds, supplies, weapons, secure storage and training space; work not yet done. Prior orders to await and assess Halvar remain. Marren away arranging noon meeting. Purse587GP9SP4CP. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -232,3 +232,6 @@ Lucio corrected Vane's understanding of service, declaring that Dark Palm lives 
 
 ## Dark Palm tasked with assessing Halvar
 Lucio instructed Dark Palm to grow in intelligence, strength, cunning and ruthlessness, remain awaiting Halvar, assess him, put him to tests and report whether he is worthy of Vortex's Touch. Vane nodded, described Halvar as competent but fearful of losing his existing livelihood, said morning warning surprised him, intends to investigate motive and resolve under danger without disclosing possible reward. Vane has not conducted tests or reached judgment; the nature of the Touch is not specified or bestowed. Halvar absent, Marren away arranging proposed noon meeting. Lucio and Dark Palm remain inside dye-house at approx 9:30 AM, purse637GP9SP4CP, resources unchanged. Await player action.
+
+## First headquarters established; 50GP allocated
+Lucio designated the dye-house as his group's first headquarters and instructed Dark Palm to furnish and equip it with necessary tools and commodities without excessive economy. Gave another 50GP, separate from 100GP wage and earlier 50GP gift. Dark Palm accepted, proposed better lock, beds, provisions, weapons, secure storage and clearing unused vats for training space; intends to arrange work after Marren and Halvar return and deal with merchants discreetly. No purchases, renovations or property ownership transfer completed; legal tenure not established. This is a designated operational headquarters, not proof of ownership. Lucio balance637GP9SP4CP minus50GP =587GP9SP4CP (58794CP). Dark Palm currently remains at dye-house under prior orders, Marren away arranging noon meeting, Halvar absent. Approx 9:30 AM. No other resource change. Await player action.
