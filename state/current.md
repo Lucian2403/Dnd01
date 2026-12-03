@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 8:55 AM inside dye-house. Lucio confirmed Marren occupies Merat's body and Merat is dead. Vane has no news of Halvar, claims knows his home; Marren recalls Ressan's orders to find Halvar. Vane asks about archive smoke. Lucio has not disclosed starting fire. Await Lucio reply. Purse737GP9SP4CP.
+**PAUSED:** Approx 8:55 AM inside dye-house. Lucio rejected preceding proposal, acknowledged archive fire as for best, asked what Vane found. Vane reports former colleague saw orders for prisoner transfers authorised by Ressan without Saren's approval, some diverted to old military post beyond southern wells; four transports in two months. Second-hand, unverified. Halvar still absent; Marren in Merat body present. Await Lucio action. Purse737GP9SP4CP.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -199,3 +199,6 @@ Lucio explicitly made his way to dye-house, leaving lower archive entrance. Pass
 
 ## Dye-house reunion — Merat's death confirmed to Vane
 Lucio confirmed to Vane that occupant of Merat's body is Marren and Merat is dead, asked for news of Halvar. Vane said none, expected Halvar here after warning others. Marren sat, said Ressan knows Halvar interfered and he heard orders to find him. Vane said Halvar's wife might know his whereabouts and claims to know where they live. Vane asked Lucio about smoke from archive and what happened. Lucio has not disclosed starting fire to Vane yet. Halvar whereabouts unknown, no search begun. Approx 8:55 AM inside dye-house, Vane and Marren present, Lucio human. No resource changes, purse737GP9SP4CP. Await player response.
+
+## Vane reports irregular prisoner transfers
+Lucio rejected the preceding proposal with 'No!', paced silently for a couple of seconds, acknowledged archive fire as for the best, asked Vane whether he found anything useful. Vane said while Lucio was downstairs he spoke to a former colleague, who reported Ressan arranging prisoner transfers without Judge Saren's approval; officially northern forts, some allegedly diverted to an old military post beyond southern wells. Colleague reportedly saw transport orders, does not know what happens at post. Vane reports four transports in past two months authorised by Ressan. Colleague not named; post name and precise location unknown. These are second-hand claims, not confirmed facts. No established link to Neral or hidden horizon plots. Halvar still absent, Marren present in Merat's body, Lucio human inside dye-house. Approx 8:55 AM, purse737GP9SP4CP, resources unchanged. Await Lucio action.
