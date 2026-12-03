@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 9:25 AM inside dye-house. After voluntary shadow experiments, Lucio joked about shadow sight and asked Vane's full name. Vane disclosed Alric Vane. Marren away arranging noon meeting, Halvar absent. Await Lucio action. Purse737GP9SP4CP.
+**PAUSED:** Approx 9:25 AM inside dye-house. Alric Vane voluntarily accepted Lucio's offer of service and title Dark Palm; extended right hand, player has not responded. Vane knows alias Vortex only. Marren away arranging noon meeting, Halvar absent. Purse737GP9SP4CP. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -217,3 +217,6 @@ Player selected investigating whether Vane has undiscovered abilities and expres
 
 ## Vane discloses full name
 Lucio joked about using shadow sight to spy on naked women, laughed, and asked Vane his full name. Vane responded dryly, referring to his seventeen years in court service, then disclosed Alric Vane, saying he has not used the full name in six months. He notes that official records list him as dead and speculates Edrin may still be receiving absence notices (unverified). Lucio now knows Vane's stated full name; Vane knows Lucio only as Vortex. No new action, power test, arrival or resource change. Approx 9:25 AM inside dye-house; Marren away arranging meeting, Halvar absent. Purse737GP9SP4CP. Await player action.
+
+## Alric Vane accepts service as Dark Palm
+Lucio refused to disclose true name, formally named Alric Vane 'the Dark Palm', offered a decisive choice to become loyal servant and soldier of the Great Shadow Vortex or leave. Lucio declared himself mighty Dark Hunter and Assassin. Vane stopped smiling, considered choice, recalled seventeen years of court service and Lucio's help after paid contract ended, stood, voluntarily accepted service, expressed desire to learn and willingness to be there when needed, extended right hand and accepted title Dark Palm. Handshake offered, not yet accepted by player. Loyalty is a voluntary personal commitment, not magical compulsion, automatic obedience, guaranteed future behavior or new supernatural mechanic. Vane knows alias Vortex, not Lucio's true name. His abilities remain demonstrated shadow finger/hand movement, short extension along floor, vision from extended shadow with eyes closed; no new training or power granted in this exchange. Approx 9:25 AM inside dye-house; Marren away arranging proposed noon meeting, Halvar absent. Purse737GP9SP4CP, resources unchanged. Await Lucio response.
