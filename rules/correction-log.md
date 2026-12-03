@@ -33,3 +33,6 @@ Player reports recent Vane/Halvar interrogation is difficult to follow: too many
 
 ## 2026-11-25 — NPC name knowledge
 Vane addressed Lucio by name without an established introduction or other acquisition. Corrected line removes name. Track NPC knowledge independently from DM knowledge; do not assume NPCs know player name, prior deeds or private facts unless shown or explicitly established.
+
+## 2026-12-03 — NPC assertions versus suspicions
+Vane incorrectly stated Lucio killed Merat when Lucio had disclosed only Merat's death. Corrected question: 'Did Merat tell you anything useful before he died?' Before each NPC statement about player actions, verify what that NPC actually witnessed, was told, or can infer. If inference, express uncertainty and ground any accusation in observable evidence and character reaction. Do not silently grant knowledge of private scenes. Marren witnessed forced transfers but departed before Merat's destruction. Vane did not witness either. Neither has an explicit confession of killing Merat.
