@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 8:55 AM inside dye-house. Lucio human, returned from burning archive; Vane and Marren (in Merat's body) present beside bench. Marren told Vane about transfer; Vane asks whether Lucio really put Marren into Merat's body. Halvar absent, whereabouts unknown; extent of fire damage unknown. Await Lucio response. Purse737GP9SP4CP.
+**PAUSED:** Approx 8:55 AM inside dye-house. Lucio confirmed Marren occupies Merat's body and Merat is dead. Vane has no news of Halvar, claims knows his home; Marren recalls Ressan's orders to find Halvar. Vane asks about archive smoke. Lucio has not disclosed starting fire. Await Lucio reply. Purse737GP9SP4CP.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -196,3 +196,6 @@ Lucio deliberately smashed a burning lamp in examination room and smashed furthe
 
 ## Return to dye-house after archive fire
 Lucio explicitly made his way to dye-house, leaving lower archive entrance. Passed cooperage; Vane no longer there. People running toward archive with buckets, cart driver watching smoke above rooftops. Roughly ten minutes elapsed; about 8:55 AM. Dye-house door slightly open, Lucio heard Vane asking where Halvar was, Marren answering he did not know and Vortex told him to find both. Lucio entered. Vane and Marren (alive in Merat's former body) standing beside bench. Marren reported events to Vane, who says Marren knew him from court and remembered his old office. Vane asks Lucio whether he really put Marren into Merat's body. Halvar not present, whereabouts unknown; Orrel's subsequent whereabouts unknown. Extent of archive damage/casualties remains unconfirmed. Lucio human with headcloth, equipment and samples retained; no new power use, damage or spending. Purse737GP9SP4CP, HP25/25, slots3/3, arrows16. Await player reply. No horizon clues introduced.
+
+## Dye-house reunion — Merat's death confirmed to Vane
+Lucio confirmed to Vane that occupant of Merat's body is Marren and Merat is dead, asked for news of Halvar. Vane said none, expected Halvar here after warning others. Marren sat, said Ressan knows Halvar interfered and he heard orders to find him. Vane said Halvar's wife might know his whereabouts and claims to know where they live. Vane asked Lucio about smoke from archive and what happened. Lucio has not disclosed starting fire to Vane yet. Halvar whereabouts unknown, no search begun. Approx 8:55 AM inside dye-house, Vane and Marren present, Lucio human. No resource changes, purse737GP9SP4CP. Await player response.
