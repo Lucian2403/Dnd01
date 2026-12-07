@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Mid-morning inside Samira's shop. Vortex clarified demand for lifelong servitude rather than business employment. Samira interested but asks him to demonstrate worth before agreeing. No allegiance or power granted. Purse492GP9SP4CP, arrows36. Await Lucio action.
+**PAUSED:** Mid-morning inside Samira's shop. Lucio demonstrated partial finger shadow transformation, shadow threads retrieving vial and resonant voice. Samira startled, holds vial and asks whether source of his power. No allegiance, consumption or power transfer established. Purse492GP9SP4CP, arrows36. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -289,3 +289,6 @@ Vortex clarified Samira would retain her shop and serve him from it by supplying
 
 ## Samira responds to demand for servitude
 Vortex clarified that he requires Samira's life and servitude, not ordinary employment or trust, and calls himself her master. Samira withdrew her hand, acknowledged the expanded terms, stated she had never served anyone that way, including her late husband (new NPC self-reported background), expressed interest in promised protection, wealth and powers, and asked him to demonstrate what makes him worthy of such allegiance. No acceptance, refusal of further negotiation, magical demonstration or binding established. Mid-morning, purse492GP9SP4CP, arrows36, resources unchanged. Await Lucio action.
+
+## Samira witnesses Vortex's shadow manifestation
+Before Samira finished speaking, Lucio raised his hand, transformed fingers one by one into moving shadow form in the shop, formed two shadow threads to retrieve his black-liquid vial from pocket and place it in Samira's hands, and used his deep internally resonating supernatural voice. Samira was visibly startled, trembled, gripped counter, stated she had never seen such an ability despite her artefact trade, examined vial and asked whether it was the source of his power. Samira now directly knows partial shadow transformation, manipulation of objects by threads and resonating voice, not other abilities. Vial currently held by Samira, no consumption, opening or ownership transfer established. No new power or allegiance granted; purse492GP9SP4CP, arrows36, mid-morning exact time unspecified. Await Lucio response.
