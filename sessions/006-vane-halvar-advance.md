@@ -315,3 +315,6 @@ Lucio withheld plans, asked how Samira came to own shop, complimented her, touch
 
 ## Samira learns Vortex alias
 Lucio introduced himself to Samira as Vortex, asked her not to go away, to come closer and expressed desire to taste her. Samira stayed seated on counter, commented on alias and said if he wants a kiss he should remove mask and ask properly. No kiss or consent to further contact established; true name undisclosed. Chest closed, entrance cloth down, Lucio mask on/gloves removed. Approx10:27 AM, purse492GP9SP4CP, arrows36, other resources unchanged. Await player action.
+
+## Samira refuses escalation
+Lucio attempted to stand Samira up and lower her dress. Samira caught the dress, restored it over her shoulders, stepped away and explicitly refused further physical advances. No intimacy occurred. She has not agreed to service, disclosed item properties or accepted payment. Approx 10:28 AM inside shop; purse492GP9SP4CP, arrows36, other resources unchanged. Await player action.
