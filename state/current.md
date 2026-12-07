@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Mid-morning at Samira's shop. Vortex offered protection and provision for service through existing shop, sourcing powerful items and information. Samira willing in principle, asks expenses covered; final terms pending. No powers demonstrated or purchases. Purse492GP9SP4CP, arrows36. Await Lucio action.
+**PAUSED:** Mid-morning inside Samira's shop. Vortex clarified demand for lifelong servitude rather than business employment. Samira interested but asks him to demonstrate worth before agreeing. No allegiance or power granted. Purse492GP9SP4CP, arrows36. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -286,3 +286,6 @@ Lucio told Samira that he intends her to follow him, claimed to possess powerful
 
 ## Terms of Samira's proposed service
 Vortex clarified Samira would retain her shop and serve him from it by supplying powerful items and information, in exchange for ongoing protection and provision. Samira considered terms, said she pays two escorts when collecting valuable merchandise outside city and considers them not particularly brave. Offered sourcing rare objects and reporting buyers, origins and prices. Asked for expenses to be covered; willing in principle, final agreement pending. She knows Vortex claims dark magical powers but has not witnessed or learned their nature. No new payment, purchase, power or allegiance finalized. Mid-morning, purse492GP9SP4CP, arrows36. Await response.
+
+## Samira responds to demand for servitude
+Vortex clarified that he requires Samira's life and servitude, not ordinary employment or trust, and calls himself her master. Samira withdrew her hand, acknowledged the expanded terms, stated she had never served anyone that way, including her late husband (new NPC self-reported background), expressed interest in promised protection, wealth and powers, and asked him to demonstrate what makes him worthy of such allegiance. No acceptance, refusal of further negotiation, magical demonstration or binding established. Mid-morning, purse492GP9SP4CP, arrows36, resources unchanged. Await Lucio action.
