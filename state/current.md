@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 10:27 AM inside Samira's shop. Lucio disclosed alias Vortex, requested intimacy; Samira remains seated, says to remove mask and ask properly for a kiss. No further contact or purchase. Purse492GP9SP4CP, arrows36. Await Lucio action.
+**PAUSED:** Approx 10:28 AM inside Samira's shop. Samira refused Lucio's attempted further physical advance, restored dress and stepped away. No purchase or intimacy. Purse492GP9SP4CP, arrows36. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -274,3 +274,6 @@ Lucio withheld plans, asked how Samira came to own shop, complimented her, touch
 
 ## Samira learns Vortex alias
 Lucio introduced himself to Samira as Vortex, asked her not to go away, to come closer and expressed desire to taste her. Samira stayed seated on counter, commented on alias and said if he wants a kiss he should remove mask and ask properly. No kiss or consent to further contact established; true name undisclosed. Chest closed, entrance cloth down, Lucio mask on/gloves removed. Approx10:27 AM, purse492GP9SP4CP, arrows36, other resources unchanged. Await player action.
+
+## Samira refuses escalation
+Lucio attempted to stand Samira up and lower her dress. Samira caught the dress, restored it over her shoulders, stepped away and explicitly refused further physical advances. No intimacy occurred. She has not agreed to service, disclosed item properties or accepted payment. Approx 10:28 AM inside shop; purse492GP9SP4CP, arrows36, other resources unchanged. Await player action.
