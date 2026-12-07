@@ -189,3 +189,6 @@ Lucio withheld plans, asked how Samira came to own shop, complimented her, touch
 
 ## Samira learns Vortex alias
 Lucio introduced himself to Samira as Vortex, asked her not to go away, to come closer and expressed desire to taste her. Samira stayed seated on counter, commented on alias and said if he wants a kiss he should remove mask and ask properly. No kiss or consent to further contact established; true name undisclosed. Chest closed, entrance cloth down, Lucio mask on/gloves removed. Approx10:27 AM, purse492GP9SP4CP, arrows36, other resources unchanged. Await player action.
+
+## Samira encounter continuity update
+Player supplied revised continuity superseding earlier refusal: mutually consensual intimate encounter occurred off-screen; Samira's dress damaged, she remained interested. Player explicitly establishes Samira does not know Vortex's shadow powers; earlier dropped entrance cloth did not establish knowledge of supernatural abilities. Samira rises, covers damaged dress with spare shawl, asks about Vortex's plans and reopens chest. Three unusual rings, narrow reportedly cold dagger, copper amulet; no prices or verified properties yet. Mid-morning, exact elapsed time unspecified, proposed noon meeting remains unconfirmed. No purchase or resource change; purse492GP9SP4CP, arrows36. Await player action.
