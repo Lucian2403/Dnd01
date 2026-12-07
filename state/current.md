@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Mid-morning at Samira's shop. Vortex proposed she follow him, disclosed claim of dark magical power without demonstration, offered power if worthy. Samira interested but asks terms; no allegiance agreed. First ring silver/dark stone, alleged burial chamber origin and life-saving properties unverified. Purse492GP9SP4CP, arrows36. Await Lucio action.
+**PAUSED:** Mid-morning at Samira's shop. Vortex offered protection and provision for service through existing shop, sourcing powerful items and information. Samira willing in principle, asks expenses covered; final terms pending. No powers demonstrated or purchases. Purse492GP9SP4CP, arrows36. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -283,3 +283,6 @@ Player supplied revised continuity superseding earlier refusal: mutually consens
 
 ## Vortex proposes Samira's service
 Lucio told Samira that he intends her to follow him, claimed to possess powerful dark magic, said he cannot demonstrate it now, and offered possibility of her becoming powerful if worthy. Samira asked in what capacity, stated she would not abandon her twelve-year business merely on his assertion, expressed interest based on experience selling unusual objects and meeting few people capable of using magic, placed hand over his and asked what he requires of her (knowledge, contacts, loyalty). She now knows his claim of dark magic, not its nature, demonstrated powers, or specific capabilities. No allegiance agreed or power granted. First ring already unwrapped: narrow silver band with unusually dark smooth stone, seller allegedly recovered it from burial chamber beyond southern wells and claimed it saved his life twice; unverified, properties/price unknown. Mid-morning exact time unspecified; purse492GP9SP4CP, arrows36, no change. Await player answer.
+
+## Terms of Samira's proposed service
+Vortex clarified Samira would retain her shop and serve him from it by supplying powerful items and information, in exchange for ongoing protection and provision. Samira considered terms, said she pays two escorts when collecting valuable merchandise outside city and considers them not particularly brave. Offered sourcing rare objects and reporting buyers, origins and prices. Asked for expenses to be covered; willing in principle, final agreement pending. She knows Vortex claims dark magical powers but has not witnessed or learned their nature. No new payment, purchase, power or allegiance finalized. Mid-morning, purse492GP9SP4CP, arrows36. Await response.
