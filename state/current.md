@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 10:26 AM at Samira's shop. Samira opened cabinet and displayed chest containing three wrapped rings, narrow dagger and copper amulet; properties and prices not established. Lucio interested in unusual items and information, has not disclosed name. Purse492GP9SP4CP, arrows36. Await action.
+**PAUSED:** Approx 10:26 AM inside Samira's shop. Lucio dropped entrance cloth with hand flick, dimming shop. Samira closed chest, questioned action and invited demonstration, remains behind counter. No purchase or further disclosure. Purse492GP9SP4CP, arrows36. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -262,3 +262,6 @@ Lucio said he came following whispers of special things and complimented Samira 
 
 ## Samira opens cabinet and presents unusual goods
 Lucio declined removing mask, made a sexual insinuation and complimented Samira through gaze, expressed interest in unusual items including rings, weapons and information. Samira responded with restrained flirtation, called him darling, redirected his attention, said she would not close shop in morning for someone whose name she did not know. Unlocked cabinet, set wooden chest on counter containing three individually cloth-wrapped rings, narrow dagger and small copper amulet. Asked which to show first, cautioned hands visible and claimed some goods worth more than shop. No item properties or prices established, no touching/purchase, no identity or powers disclosed. Approx10:26 AM, purse492GP9SP4CP, arrows36, resources unchanged. Await player choice.
+
+## Lucio darkens Samira's shop
+Lucio told Samira he was no ordinary customer and would show something worth more than her shop and rings. Entered the tiny shop and flicked his hand, causing the entrance cloth to drop and dim the interior. Samira turned to the entrance, stopped smiling, asked whether he caused it, closed the chest and stated she usually decides when the shop closes. Remains behind counter, curious but guarded, invited him to show what he meant. No further power demonstration, purchase, physical contact or disclosure yet. Entrance cloth is down, not a locked or blocked exit. Approx10:26 AM; purse492GP9SP4CP, arrows36, other resources unchanged. Await player action.
