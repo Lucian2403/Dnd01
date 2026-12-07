@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 10:12 AM at weapons shop. Lucio bought20 arrows and maintenance kit for10GP; purse492GP9SP4CP, arrows36. Blacksmith gave optional lead: Samira old valuables dealer eastern market, brass lantern/no sign, reportedly purchased unusual cold knife. Unverified testimony. Dark Palm at dye-house, Marren away, Halvar absent. Await Lucio action.
+**PAUSED:** Approx 10:12 AM at weapons shop. Lucio warned blacksmith of coming trouble. Blacksmith says court visitor made similar warning while seeking gate repair and asks whether this concerns archive fire; unverified, no established link. Samira lead available. Purse492GP9SP4CP, arrows36. Await Lucio response.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -247,3 +247,6 @@ Lucio left clothing shop wearing established black outfit including blackened st
 
 ## Arrows and maintenance kit purchased; unusual goods merchant lead
 Lucio requested twenty hardened steel arrows (8GP) and weapon maintenance kit (2GP), and asked blacksmith where to find uncommon/supernatural items. Blacksmith supplied arrows tied in bundle and leather pouch with oil, small sharpening stone, cloth and maintenance tools. Purchase total10GP; purse502GP9SP4CP ->492GP9SP4CP; arrows16 ->36, no new mechanical ammunition bonus. Blacksmith named Samira, old valuables dealer near eastern market, brass lantern above entrance, no sign. Claims she buys from travellers, excavators and people searching abandoned settlements beyond wells. Blacksmith recounted caravan guard's knife that remained cold to touch when heated while other forge steel was red; refused work, Samira reportedly bought it the next day. This is NPC testimony only, current stock and supernatural properties unverified; no link to existing plots established. Approx10:12 AM estimated. Lucio at blacksmith shop wearing black outfit with steel mask, AC15 HP25/25. No forced quest; noon meeting remains unconfirmed. Await action.
+
+## Blacksmith hears Vortex's warning
+Lucio told blacksmith to keep head down, warning trouble and dark times would arrive soon. Blacksmith replied another man had issued a similar warning today, reportedly came from court seeking repair of damaged gate, and asked if Lucio meant archive fire. This is his testimony, not independently verified, no link established; blacksmith does not know Lucio's involvement in fire. No player movement, payment or resource change. Approx10:12 AM weapons shop, purse492GP9SP4CP, arrows36. Await player response.
