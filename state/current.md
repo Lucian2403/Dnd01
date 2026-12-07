@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 10:26 AM inside Samira's shop. Lucio dropped entrance cloth with hand flick, dimming shop. Samira closed chest, questioned action and invited demonstration, remains behind counter. No purchase or further disclosure. Purse492GP9SP4CP, arrows36. Await Lucio action.
+**PAUSED:** Approx 10:26 AM inside Samira's shop. Lucio approached, removed gloves, touched Samira's cheek and mentioned plans for her. She lowered his hand, set a boundary, and asked what plans he meant. Mask on, chest closed, entrance cloth down. Purse492GP9SP4CP, arrows36. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -265,3 +265,6 @@ Lucio declined removing mask, made a sexual insinuation and complimented Samira 
 
 ## Lucio darkens Samira's shop
 Lucio told Samira he was no ordinary customer and would show something worth more than her shop and rings. Entered the tiny shop and flicked his hand, causing the entrance cloth to drop and dim the interior. Samira turned to the entrance, stopped smiling, asked whether he caused it, closed the chest and stated she usually decides when the shop closes. Remains behind counter, curious but guarded, invited him to show what he meant. No further power demonstration, purchase, physical contact or disclosure yet. Entrance cloth is down, not a locked or blocked exit. Approx10:26 AM; purse492GP9SP4CP, arrows36, other resources unchanged. Await player action.
+
+## Samira — personal advance and boundary
+Lucio approached Samira very closely, removed gloves, touched her face with left hand and finger near lips, said he had big plans for her. Samira briefly allowed contact, gently lowered his hand by the wrist, responded with restrained flirtation, explicitly distinguished curiosity from permission, asked about his plans. No further intimacy, agreement, allegiance, purchase, power demonstration or identity disclosure. Gloves removed, mask remains on. Chest closed, entrance cloth down but exit unobstructed. Approx10:26 AM, purse492GP9SP4CP, arrows36, HP25/25 AC15 unchanged. Await player action.
