@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 10:25 AM at Samira's shop. Lucio complimented Samira and mentioned rumours of special goods. She reciprocated with restrained flirtation, stood by locked cabinet with key, asked what kinds of unusual items interest him. Cabinet not opened. Purse492GP9SP4CP, arrows36. Await Lucio response.
+**PAUSED:** Approx 10:26 AM at Samira's shop. Samira opened cabinet and displayed chest containing three wrapped rings, narrow dagger and copper amulet; properties and prices not established. Lucio interested in unusual items and information, has not disclosed name. Purse492GP9SP4CP, arrows36. Await action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -259,3 +259,6 @@ Lucio travelled east from weapons shop wearing full black outfit with steel mask
 
 ## Samira responds to flirtation
 Lucio said he came following whispers of special things and complimented Samira as special too. Samira responded with restrained flirtation, asking whether handsome beneath mask, then dryly noted handsome customers unable to afford earrings. She rose, went to locked cabinet, took key from belt and said unusual possessions include valuable, dangerous and unidentified things; asked whether weapons, jewellery or things that should not exist. Cabinet not yet opened; no stock or properties established. Player OOC preference: Samira receptive to flirting but not immediately intimate; retain adult innuendo and independent motives. Approx 10:25 AM, purse492GP9SP4CP, arrows36; no resource change. Await response.
+
+## Samira opens cabinet and presents unusual goods
+Lucio declined removing mask, made a sexual insinuation and complimented Samira through gaze, expressed interest in unusual items including rings, weapons and information. Samira responded with restrained flirtation, called him darling, redirected his attention, said she would not close shop in morning for someone whose name she did not know. Unlocked cabinet, set wooden chest on counter containing three individually cloth-wrapped rings, narrow dagger and small copper amulet. Asked which to show first, cautioned hands visible and claimed some goods worth more than shop. No item properties or prices established, no touching/purchase, no identity or powers disclosed. Approx10:26 AM, purse492GP9SP4CP, arrows36, resources unchanged. Await player choice.
