@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 10:26 AM inside Samira's shop. Lucio approached, removed gloves, touched Samira's cheek and mentioned plans for her. She lowered his hand, set a boundary, and asked what plans he meant. Mask on, chest closed, entrance cloth down. Purse492GP9SP4CP, arrows36. Await Lucio action.
+**PAUSED:** Approx 10:27 AM inside Samira's shop. Samira declined further physical advance and explained she bought shop twelve years ago after caravan trading south of Veyr. No purchase or disclosure. Purse492GP9SP4CP, arrows36. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -268,3 +268,6 @@ Lucio told Samira he was no ordinary customer and would show something worth mor
 
 ## Samira — personal advance and boundary
 Lucio approached Samira very closely, removed gloves, touched her face with left hand and finger near lips, said he had big plans for her. Samira briefly allowed contact, gently lowered his hand by the wrist, responded with restrained flirtation, explicitly distinguished curiosity from permission, asked about his plans. No further intimacy, agreement, allegiance, purchase, power demonstration or identity disclosure. Gloves removed, mask remains on. Chest closed, entrance cloth down but exit unobstructed. Approx10:26 AM, purse492GP9SP4CP, arrows36, HP25/25 AC15 unchanged. Await player action.
+
+## Samira's background and refusal
+Lucio withheld plans, asked how Samira came to own shop, complimented her, touched her face again and pressed finger to lips with command to lick it. Samira turned head aside, stepped back and declined. She adjusted dress, sat on counter edge, said she bought shop twelve years ago after travelling with caravans and buying jewellery and antiques from settlements south of Veyr; claims customers include wealthy people and criminals, and that she sources unusual goods. These are her statements, not independently verified. No intimacy or agreement, purchase, identity disclosure or resource change. Approx10:27 AM, purse492GP9SP4CP, arrows36. Await player action.
