@@ -291,3 +291,6 @@ Lucio requested twenty hardened steel arrows (8GP) and weapon maintenance kit (2
 
 ## Blacksmith hears Vortex's warning
 Lucio told blacksmith to keep head down, warning trouble and dark times would arrive soon. Blacksmith replied another man had issued a similar warning today, reportedly came from court seeking repair of damaged gate, and asked if Lucio meant archive fire. This is his testimony, not independently verified, no link established; blacksmith does not know Lucio's involvement in fire. No player movement, payment or resource change. Approx10:12 AM weapons shop, purse492GP9SP4CP, arrows36. Await player response.
+
+## Blacksmith receives warning about trusting familiar faces
+Lucio advised the blacksmith that knowing less is better for his business and not to trust anyone even if resembling his father. Blacksmith said his father had been dead fourteen years, briefly asked whether he should worry, then withdrew the question and set purchased goods within reach. No new knowledge of transfers or Lucio's identity established for blacksmith. No new purchase or resource change. Approx 10:12 AM, weapons shop, purse492GP9SP4CP, arrows36. Await player action.
