@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 10:12 AM at weapons shop. Lucio warned blacksmith of coming trouble. Blacksmith says court visitor made similar warning while seeking gate repair and asks whether this concerns archive fire; unverified, no established link. Samira lead available. Purse492GP9SP4CP, arrows36. Await Lucio response.
+**PAUSED:** Approx 10:12 AM at weapons shop. Lucio warned blacksmith not to trust familiar faces; blacksmith withdrew his question. Samira lead available. Purse492GP9SP4CP, arrows36. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -250,3 +250,6 @@ Lucio requested twenty hardened steel arrows (8GP) and weapon maintenance kit (2
 
 ## Blacksmith hears Vortex's warning
 Lucio told blacksmith to keep head down, warning trouble and dark times would arrive soon. Blacksmith replied another man had issued a similar warning today, reportedly came from court seeking repair of damaged gate, and asked if Lucio meant archive fire. This is his testimony, not independently verified, no link established; blacksmith does not know Lucio's involvement in fire. No player movement, payment or resource change. Approx10:12 AM weapons shop, purse492GP9SP4CP, arrows36. Await player response.
+
+## Blacksmith receives warning about trusting familiar faces
+Lucio advised the blacksmith that knowing less is better for his business and not to trust anyone even if resembling his father. Blacksmith said his father had been dead fourteen years, briefly asked whether he should worry, then withdrew the question and set purchased goods within reach. No new knowledge of transfers or Lucio's identity established for blacksmith. No new purchase or resource change. Approx 10:12 AM, weapons shop, purse492GP9SP4CP, arrows36. Await player action.
