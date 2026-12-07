@@ -318,3 +318,6 @@ Lucio introduced himself to Samira as Vortex, asked her not to go away, to come 
 
 ## Samira refuses escalation
 Lucio attempted to stand Samira up and lower her dress. Samira caught the dress, restored it over her shoulders, stepped away and explicitly refused further physical advances. No intimacy occurred. She has not agreed to service, disclosed item properties or accepted payment. Approx 10:28 AM inside shop; purse492GP9SP4CP, arrows36, other resources unchanged. Await player action.
+
+## Samira encounter continuity update
+Player supplied revised continuity superseding earlier refusal: mutually consensual intimate encounter occurred off-screen; Samira's dress damaged, she remained interested. Player explicitly establishes Samira does not know Vortex's shadow powers; earlier dropped entrance cloth did not establish knowledge of supernatural abilities. Samira rises, covers damaged dress with spare shawl, asks about Vortex's plans and reopens chest. Three unusual rings, narrow reportedly cold dagger, copper amulet; no prices or verified properties yet. Mid-morning, exact elapsed time unspecified, proposed noon meeting remains unconfirmed. No purchase or resource change; purse492GP9SP4CP, arrows36. Await player action.
