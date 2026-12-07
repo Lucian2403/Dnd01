@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 10:12 AM at weapons shop. Lucio warned blacksmith not to trust familiar faces; blacksmith withdrew his question. Samira lead available. Purse492GP9SP4CP, arrows36. Await Lucio action.
+**PAUSED:** Approx 10:25 AM at Samira's unusual valuables shop, eastern market, brass lantern above doorway. Lucio made suggestive compliment, Samira introduced herself and asked what he seeks. No purchases or disclosure yet. Purse492GP9SP4CP, arrows36. Await Lucio response.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -253,3 +253,6 @@ Lucio told blacksmith to keep head down, warning trouble and dark times would ar
 
 ## Blacksmith receives warning about trusting familiar faces
 Lucio advised the blacksmith that knowing less is better for his business and not to trust anyone even if resembling his father. Blacksmith said his father had been dead fourteen years, briefly asked whether he should worry, then withdrew the question and set purchased goods within reach. No new knowledge of transfers or Lucio's identity established for blacksmith. No new purchase or resource change. Approx 10:12 AM, weapons shop, purse492GP9SP4CP, arrows36. Await player action.
+
+## Samira's shop — first meeting
+Lucio travelled east from weapons shop wearing full black outfit with steel mask. Found brass lantern above narrow unmarked doorway between spice stall and old copper-pot seller. Interior shelves crowded with old boxes, wrapped bundles, tarnished metal, cracked glass and worked stone. Woman mid-forties approximately, dark hair, silver rings, behind counter reading folded paper, asked what he sought. Lucio leaned forward and made a suggestive compliment about her revealing attire and being gifted. She followed his gaze, replied dryly about his steel and leather, leaned back, identified herself as Samira and asked what he came to buy. No purchase or disclosure of identity, powers, samples or blacksmith's knife story yet. Approx10:25 AM estimated travel; purse492GP9SP4CP, arrows36, AC15 HP25/25 unchanged. Dark Palm at dye-house, Marren away, Halvar absent. Await player response.
