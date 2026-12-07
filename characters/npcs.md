@@ -186,3 +186,6 @@ Lucio declined removing mask, made a sexual insinuation and complimented Samira 
 
 ## Samira's background and refusal
 Lucio withheld plans, asked how Samira came to own shop, complimented her, touched her face again and pressed finger to lips with command to lick it. Samira turned head aside, stepped back and declined. She adjusted dress, sat on counter edge, said she bought shop twelve years ago after travelling with caravans and buying jewellery and antiques from settlements south of Veyr; claims customers include wealthy people and criminals, and that she sources unusual goods. These are her statements, not independently verified. No intimacy or agreement, purchase, identity disclosure or resource change. Approx10:27 AM, purse492GP9SP4CP, arrows36. Await player action.
+
+## Samira learns Vortex alias
+Lucio introduced himself to Samira as Vortex, asked her not to go away, to come closer and expressed desire to taste her. Samira stayed seated on counter, commented on alias and said if he wants a kiss he should remove mask and ask properly. No kiss or consent to further contact established; true name undisclosed. Chest closed, entrance cloth down, Lucio mask on/gloves removed. Approx10:27 AM, purse492GP9SP4CP, arrows36, other resources unchanged. Await player action.
