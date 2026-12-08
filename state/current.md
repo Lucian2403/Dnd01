@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Mid-morning at Samira's shop. Samira agreed to act as Vortex's intelligence contact and artefact specialist, returned to business and unwrapped remaining two rings. Properties/prices not established. Purse492GP9SP4CP, arrows36. Await Lucio action.
+**PAUSED:** Estimated 11:15 AM inside Samira's reopened shop. Lucio ordered independent artefact examination and later report. Samira agreed, secured artefacts, placed black-liquid vial beside Lucio's gloves for return (not yet collected), raised entrance cloth. No purchase or new results. Purse492GP9SP4CP, arrows36. Noon meeting unconfirmed. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -313,3 +313,6 @@ Lucio explicitly told Samira to leave Farid Kassan alone, considering him insign
 
 ## Samira receives standing intelligence assignment
 Lucio confirmed Samira is to be his eyes and ears in her shop and expressed personal affection. Samira reciprocated briefly, returned to business and agreed to question suppliers and examine unusual goods, reporting significant findings to Vortex first. Unwrapped remaining two rings; their appearance, properties and prices not yet established. Earlier order to leave Farid alone remains. No new purchase, power, resource expenditure or investigation result. Mid-morning, exact time unspecified; purse492GP9SP4CP, arrows36. Await player action.
+
+## Samira assigned independent artefact examination; shop reopened
+Lucio declined assisting with examination, ordered Samira to independently examine artefacts and report on his later return, reopen shop, resume normal business and remember her allegiance. Samira acknowledged master, intends to examine items individually and keep written findings, locked artefacts back in cabinet, offered to return black-liquid vial rather than experiment further for now, placed it beside Lucio's removed gloves. Lucio has not yet picked up either item; vial had thirteen drops used cumulatively (Vane five, Samira eight), remainder unknown, resealing not explicitly established. Samira raised entrance cloth, shop reopened; intends keep arrangement private. No examination results or purchases yet. Lucio still inside shop, human; no departure assumed. Estimated in-world time 11:15 AM (DM estimate after unspecified encounter, briefing and tests); proposed noon meeting unconfirmed. Purse492GP9SP4CP, arrows36, HP25/25 AC15 unchanged. Dark Palm last known at dye-house, Halvar absent, Marren away arranging meeting. Await player action.
