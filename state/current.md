@@ -2,7 +2,7 @@
 Last synchronized 2026-11-25. Real date is not campaign time.
 [CONTINUE](../CONTINUE.md) · [Latest checkpoint](../checkpoints/2026-11-24-halvar-advance-paid.md) · [Full dye-house history](../sessions/006-vane-halvar-advance.md) · [DM operating requirements](../rules/dm-operating.md) · [dialogue](../rules/dialogue.md) · [corrections](../rules/correction-log.md) · [player](../characters/player.md) · [powers](shadow-powers.md) · [NPCs](../characters/npcs.md) · [ledger](ledger.md).
 
-**PAUSED:** Approx 11:15 AM inside Samira's reopened shop. Lucio donned gloves and retrieved vial; Samira bowed and kissed his gloved hand on instruction, reaffirming allegiance. Independent artefact examination pending. Purse492GP9SP4CP, arrows36. Noon meeting unconfirmed. Await Lucio action.
+**PAUSED:** Approx 11:35 AM inside dye-house headquarters. Lucio returned; Dark Palm and Marren present. Marren reports Ressan agreed to meet apparent Merat at his residence at noon and ordered Halvar arrested, two officers sent to Halvar's home. Halvar hasn't returned; status unknown. No departure yet. Purse492GP9SP4CP, arrows36. Await Lucio action.
 
 ## Resources
 **737GP9SP4CP** (73794CP). Halvar contract complete and fully paid: 250GP advance + 250GP base balance + 50GP live delivery bonus, all collected.
@@ -319,3 +319,6 @@ Lucio declined assisting with examination, ordered Samira to independently exami
 
 ## Vortex collects equipment; Samira acknowledges allegiance
 Lucio put his gloves back on, retrieved the black-liquid vial from counter, extended hand and ordered Samira to bow and kiss it. Samira checked open entrance, no customers inside, took gloved hand, bowed head and kissed it, addressed him as master and said she would report useful findings on return. No further intimacy, power or purchase. Vial retrieved, thirteen drops previously used, remainder unspecified; closure not explicitly stated. Lucio still inside reopened shop at approximately 11:15 AM. Purse492GP9SP4CP, arrows36, HP25/25 AC15. Await player action; noon meeting unconfirmed.
+
+## Return to headquarters; Marren reports noon appointment
+Lucio returned from Samira's reopened shop to dye-house wearing full black outfit. Arrival estimated 11:35 AM, roughly 25 minutes before noon. Dark Palm opened door, Marren present at table in Merat's body/coat with water. Marren reports Ressan agreed to meet him at residence at noon, believing Merat has important information about morning examination. Marren says he personally heard Ressan order Halvar arrested and two court officers sent to Halvar's home. Dark Palm reports Halvar has not returned; arrest outcome unknown. These are NPC reports, not independently verified. Ressan agreed to meet apparent Merat, not explicitly Vortex or Dark Palm. No departure for residence or assessment of Halvar yet, no headquarters improvements confirmed completed. Purse492GP9SP4CP, arrows36, HP25/25 AC15, other resources unchanged. Vial carried by Lucio. Await player action. Player also reaffirmed private long-term plot introductions should happen naturally without announcement; retain existing DM-only instructions.
