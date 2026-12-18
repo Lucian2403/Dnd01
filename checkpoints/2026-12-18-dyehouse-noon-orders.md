@@ -1,0 +1,20 @@
+# Checkpoint — dye-house, noon orders
+Recorded 2026-12-18 (real date, not campaign date). No gameplay advanced.
+
+## Exact stop
+Approx 11:35 AM, old dye-house headquarters near tanneries south of market. Lucio human in full black outfit, Dark Palm and Marren present. Both acknowledged orders; Dark Palm covered his face, Marren checked coat pockets and said "I should leave in ten minutes." Neither departed. Await Lucio action; no time advance.
+
+## Resources
+492GP9SP4CP (49294CP), HP25/25, AC15, slots3/3, Lucky1/2, free Hunter's Mark2/2, Dreadful Strike2/2, Heroic Inspiration1, HD3d10 unspent, 36 arrows. Drinking water and ale skins partly consumed; exact amounts unknown. Six hours sleep 1–7 AM, no completed Long Rest. No active concentration or condition. Black cloak, headcloth, blackened steel lower-face mask, reinforced gauntlets, black studded leather, black boots; original weapons and equipment retained, previous worn armour disposition unspecified. Maintenance kit. Original curved black glass shard safely pocketed, second linen-wrapped fragment from examination room, black liquid vial carried (13 drops used, remaining volume and resealing unspecified).
+
+## People and orders
+Dark Palm (Alric Vane in Edrin's body): sworn voluntary servant, limited independent shadow movement, verified shadow sight and tactile perception after five drops; no completed martial training. Ordered secretly locate Halvar, assess loyalty until detained, then rescue him; start at home, trace detention, normally cells beneath Third Court per Marren. If betrayal, bring him to Vortex for decision. Marren (in Merat's body): cooperating, not sworn; noon appointment at Ressan residence, expected alone, keep Ressan occupied until Vortex arrives. Ressan reportedly ordered two officers to Halvar's home; actual arrest unknown. Samira: sworn voluntary servant, eastern market brass-lantern shop, eight drops left palm, unusual-object perception within ~2 inches, located black glass in dagger handle; dagger warmed after removal. Retains artefacts, investigate independently and report; explicitly leave Farid Kassan alone. Halvar absent, not sworn, assessment pending. Merat, Adil, Tariq permanently destroyed; Orrel and Yasin restored; Edrin whereabouts unknown. Do not infer NPC knowledge of private acts or Lucio's true name.
+
+## Current investigations
+No active paid contract. Ressan appointment noon, Cypress Street opposite public baths, northern Veyr; three floors, green door, private study second floor, normally two guards and household per Merat testimony, actual occupancy unknown. Ressan expects apparent Merat only. No Vortex entry plan established. Halvar arrest ordered, outcome unknown. Archive fire started by Lucio; final damage, casualties, surviving records unknown. Merat claimed 17 successful transfers, Neral taken alive by Ressan, source of glass outside city; Vane relayed second-hand reports of four prisoner transports diverted to old military post beyond southern wells. No confirmed connection beyond evidence. Samira's investigations pending. Earlier cases remain historical/open as recorded; no compulsory quest.
+
+## Ledger
+23794CP +25000 advance +30000 balance/bonus -5000 gift -10000 training/personal allocation -5000 headquarters allocation -8500 outfit -800 arrows -200 maintenance =49294CP. Contract paid 550GP total. Headquarters designated, legal tenure and improvements unconfirmed; 50GP allocated, spending unknown. Dark Palm's personal funds not established.
+
+## Authority
+Latest accepted scene and player corrections govern. Preserve all established custom powers without invented costs or caps. See [live state](../state/current.md), [full session](../sessions/006-vane-halvar-advance.md), [player](../characters/player.md), [NPCs](../characters/npcs.md), [powers](../state/shadow-powers.md), [ledger](../state/ledger.md), [open matters](../state/open-threads.md), [AGENTS](../AGENTS.md). Historical records remain intact. No new facts established by this checkpoint.
