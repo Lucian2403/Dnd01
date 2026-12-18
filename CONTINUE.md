@@ -1,4 +1,21 @@
 # Continue Lucio's Veyr campaign
+Repository Lucian2403/Dnd01 · handoff 2026-12-18.
+
+## Exact stop
+Approx 11:35 AM, old dye-house headquarters near tanneries south of market. Lucio human in full black outfit, Dark Palm and Marren present. Both acknowledged orders; Dark Palm covered his face, Marren checked coat pockets and said "I should leave in ten minutes." Neither departed. Await Lucio action; no time advance.
+492GP9SP4CP (49294CP), HP25/25, AC15, slots3/3, Lucky1/2, free Hunter's Mark2/2, Dreadful Strike2/2, Heroic Inspiration1, HD3d10 unspent, 36 arrows. Drinking water and ale skins partly consumed; exact amounts unknown. Six hours sleep 1–7 AM, no completed Long Rest. No active concentration or condition. Black cloak, headcloth, blackened steel lower-face mask, reinforced gauntlets, black studded leather, black boots; original weapons and equipment retained, previous worn armour disposition unspecified. Maintenance kit. Original curved black glass shard safely pocketed, second linen-wrapped fragment from examination room, black liquid vial carried (13 drops used, remaining volume and resealing unspecified).
+
+## Current orders
+Dark Palm (Alric Vane in Edrin's body): sworn voluntary servant, limited independent shadow movement, verified shadow sight and tactile perception after five drops; no completed martial training. Ordered secretly locate Halvar, assess loyalty until detained, then rescue him; start at home, trace detention, normally cells beneath Third Court per Marren. If betrayal, bring him to Vortex for decision. Marren (in Merat's body): cooperating, not sworn; noon appointment at Ressan residence, expected alone, keep Ressan occupied until Vortex arrives. Ressan reportedly ordered two officers to Halvar's home; actual arrest unknown. Samira: sworn voluntary servant, eastern market brass-lantern shop, eight drops left palm, unusual-object perception within ~2 inches, located black glass in dagger handle; dagger warmed after removal. Retains artefacts, investigate independently and report; explicitly leave Farid Kassan alone. Halvar absent, not sworn, assessment pending. Merat, Adil, Tariq permanently destroyed; Orrel and Yasin restored; Edrin whereabouts unknown. Do not infer NPC knowledge of private acts or Lucio's true name.
+
+## Mandatory reading
+Start with [AGENTS](AGENTS.md), [DM requirements](rules/dm-operating.md), [dialogue](rules/dialogue.md), [corrections](rules/correction-log.md), [live state](state/current.md), [powers](state/shadow-powers.md), [latest checkpoint](checkpoints/2026-12-18-dyehouse-noon-orders.md), [session006](sessions/006-vane-halvar-advance.md). Consult [player](characters/player.md), [NPCs](characters/npcs.md), [ledger](state/ledger.md), [open matters](state/open-threads.md), [world](canon/world.md) as relevant. Follow all AGENTS startup instructions. Older checkpoints are historical.
+
+## Authority
+Latest explicit player correction > accepted scene/live state > canon > older snapshots. No time advance or invented actions during documentation. Preserve established custom powers and NPC knowledge boundaries. Veyr is not The Pall.
+
+## Previous handoff (historical)
+# Continue Lucio's Veyr campaign
 Repository Lucian2403/Dnd01 · main · handoff 2026-11-25.
 
 ## Resume instruction
