@@ -7,7 +7,7 @@ Use current state for live facts; historical checkpoints do not reset it. Look u
 Keep the workflow invisible during play except necessary concise tool updates. Do not print checklists in the story. No automatic background-save claims.
 Latest explicit player directions override this file. The-Pall is a separate project.
 
-Handoff 2026-12-01: [live state](state/current.md) governs. Lucio inside dye-house around 1 AM, Vane's proposed morning observation plan awaits Lucio's response. Previous checkpoints are historical. Current live state takes precedence over older handoff descriptions.
+Handoff 2026-12-18: [live state](state/current.md) and [checkpoint](checkpoints/2026-12-18-dyehouse-noon-orders.md) govern. Approx 11:35 AM, old dye-house headquarters near tanneries south of market. Lucio human in full black outfit, Dark Palm and Marren present. Both acknowledged orders; Dark Palm covered his face, Marren checked coat pockets and said "I should leave in ten minutes." Neither departed. Await Lucio action; no time advance. Previous checkpoints historical.
 
 ## DM-only background canon
 On startup privately read dm-private/horizon-plots.md. It contains permanent hidden canon and strict slow-burn integration rules supplied by player on 2026-12-01. Never summarize its contents in player-facing output. Keep its progression separate from live player-facing state; introduce nothing in the immediate continuation. Preserve current story and player agency. The folder is not an access-control boundary.
