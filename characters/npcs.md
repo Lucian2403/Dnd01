@@ -1,6 +1,11 @@
 # NPC records
 
-## Current scene — returned to dye-house (2026-11-25)
+## Current scene — 2026-12-18
+Dark Palm (Alric Vane in Edrin's body): sworn voluntary servant, limited independent shadow movement, verified shadow sight and tactile perception after five drops; no completed martial training. Ordered secretly locate Halvar, assess loyalty until detained, then rescue him; start at home, trace detention, normally cells beneath Third Court per Marren. If betrayal, bring him to Vortex for decision. Marren (in Merat's body): cooperating, not sworn; noon appointment at Ressan residence, expected alone, keep Ressan occupied until Vortex arrives. Ressan reportedly ordered two officers to Halvar's home; actual arrest unknown. Samira: sworn voluntary servant, eastern market brass-lantern shop, eight drops left palm, unusual-object perception within ~2 inches, located black glass in dagger handle; dagger warmed after removal. Retains artefacts, investigate independently and report; explicitly leave Farid Kassan alone. Halvar absent, not sworn, assessment pending. Merat, Adil, Tariq permanently destroyed; Orrel and Yasin restored; Edrin whereabouts unknown. Do not infer NPC knowledge of private acts or Lucio's true name.
+Approx 11:35 AM, old dye-house headquarters near tanneries south of market. Lucio human in full black outfit, Dark Palm and Marren present. Both acknowledged orders; Dark Palm covered his face, Marren checked coat pockets and said "I should leave in ten minutes." Neither departed. Await Lucio action; no time advance.
+All following entries are historical; latest accepted knowledge corrections govern.
+
+## Historical scene — returned to dye-house (2026-11-25)
 - Vane opened door, saw Halvar alive, questioned him about physician requesting second needle and claimed he was on table. Halvar recognized apparent Edrin's face, asked who told Vane, then asked Lucio who this man is. Halvar's wife age34 claimed, objects to involving her; no verification. No item handover or payout.
 
 ## Historical canal wharf scene (2026-11-25)
