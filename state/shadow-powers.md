@@ -1,5 +1,8 @@
 # Lucio's established shadow abilities
-Live observations through latest dye-house checkpoint (2026-11-24). These custom feats are actual campaign canon and coexist with Ranger 3. Earlier practice or proposed future discipline is not a cap. No arbitrary spell-slot, HP, Luck, fixed range, use-count or concentration cost has been established for these feats.
+Live observations through noon-orders checkpoint (2026-12-18). These custom feats are actual campaign canon and coexist with Ranger 3. Earlier practice or proposed future discipline is not a cap. No arbitrary spell-slot, HP, Luck, fixed range, use-count or concentration cost has been established for these feats.
+
+## Current demonstrated developments
+Lucio: precision shadow lock manipulation; room-wide fume and resonating voice; forced extraction of Merat and Marren, transfer of Marren into Merat's fresh body and restoration of Orrel; destruction of Merat's shade. Prior Tariq conversion/destruction and Adil destruction remain canon. No universal resurrection or invulnerability established. Dark Palm: verified limited shadow movement, sight and tactile perception after five drops. Samira: reported left-hand unusual-object perception within ~2 inches after eight drops; located concealed black glass in dagger handle. Causation, durability and wider limits unknown. See chronological entries below.
 
 | Ability | Demonstrated result | Limits / unanswered questions |
 |---|---|---|
@@ -10,7 +13,7 @@ Live observations through latest dye-house checkpoint (2026-11-24). These custom
 | Shape concealment | Took shape of an actual tree's shadow | Not blanket invisibility or guaranteed anonymity |
 | Passing a narrow opening | Entered old chamber through stone crack in fume form | Not proof of passing through solid unbroken matter |
 | Shadow hands and strength | Pulled rescue rope, carried wounded workers, crushed iron wall ring without hurting Sami | Not proof that all supernatural beings can be gripped |
-| Fume-charged arrow | One shot demolished stone arch with sonic report, arrow destroyed | This is one demonstrated extreme feat; repeatability/cost not quantified. 16 arrows remain |
+| Fume-charged arrow | One shot demolished stone arch with sonic report, arrow destroyed | This is one demonstrated extreme feat; repeatability/cost not quantified. 36 arrows currently remain after later purchase |
 | Inhuman voice projection | Muffled voice apparently from multiple directions heard in Harun yard | Presentation succeeded; no mechanical fear condition/mind control. First-witness reactions corrected by authorized yard rewrite, sessions/004-harun-arrival-rewrite.md; retain disrupted work and individual responses |
 | Controlled departure | Walked clear, shifted gradually and flew without repeating ground shockwave | Prior fast departure still caused falls/bruises; do not add another blast when not declared |
 
