@@ -1,7 +1,9 @@
 # Campaign record
 
-## Latest resume point — authoritative pointer, 2026-11-24
-[CONTINUE](CONTINUE.md), [current state](state/current.md), [latest checkpoint](checkpoints/2026-11-24-halvar-advance-paid.md), [session006](sessions/006-vane-halvar-advance.md). All 19 requirements in AGENTS.md and rules/dm-operating.md plus dialogue and correction log. Lucio human, dye-house, 250GP advance collected, purse487GP9SP4CP, HP25/25, slots3/3, 16arrows. Vane requests Halvar alive with intact hands and employer concealed for extra50GP; response pending. Last exact line in checkpoint. No departure or time advance. All older snapshots historical.
+## Latest resume point — authoritative pointer, 2026-12-18
+[CONTINUE](CONTINUE.md), [current state](state/current.md), [latest checkpoint](checkpoints/2026-12-18-dyehouse-noon-orders.md), [session006](sessions/006-vane-halvar-advance.md). Approx 11:35 AM, old dye-house headquarters near tanneries south of market. Lucio human in full black outfit, Dark Palm and Marren present. Both acknowledged orders; Dark Palm covered his face, Marren checked coat pockets and said "I should leave in ten minutes." Neither departed. Await Lucio action; no time advance.
+492GP9SP4CP (49294CP), HP25/25, AC15, slots3/3, Lucky1/2, free Hunter's Mark2/2, Dreadful Strike2/2, Heroic Inspiration1, HD3d10 unspent, 36 arrows. Drinking water and ale skins partly consumed; exact amounts unknown. Six hours sleep 1–7 AM, no completed Long Rest. No active concentration or condition. Black cloak, headcloth, blackened steel lower-face mask, reinforced gauntlets, black studded leather, black boots; original weapons and equipment retained, previous worn armour disposition unspecified. Maintenance kit. Original curved black glass shard safely pocketed, second linen-wrapped fragment from examination room, black liquid vial carried (13 drops used, remaining volume and resealing unspecified).
+All older snapshots historical.
 
 ## Historical setup state
 Restart requested on 2026-10-29. No gameplay has taken place. No character sheet, equipment, money, debts, rolls or consequences have been established.
