@@ -1,7 +1,10 @@
 # Lucio
 
-## Live player state — Halvar advance collected (2026-11-24)
-Lucio human form inside dye-house, observing discussion after completed delivery and collection. **737GP9SP4CP** (73794CP). Contract fully paid550GP. Slate/key with Vane; vault key remains Vane's. HP25/25, AC15, slots3/3, Lucky1/2, free Mark2/2, Dreadful2/2, Inspiration1, HD3d10, 16 arrows, full water/ale skins. Shard safely pocketed; no further resource change. See live state.
+## Live player state — 2026-12-18
+Approx 11:35 AM, old dye-house headquarters near tanneries south of market. Lucio human in full black outfit, Dark Palm and Marren present. Both acknowledged orders; Dark Palm covered his face, Marren checked coat pockets and said "I should leave in ten minutes." Neither departed. Await Lucio action; no time advance.
+492GP9SP4CP (49294CP), HP25/25, AC15, slots3/3, Lucky1/2, free Hunter's Mark2/2, Dreadful Strike2/2, Heroic Inspiration1, HD3d10 unspent, 36 arrows. Drinking water and ale skins partly consumed; exact amounts unknown. Six hours sleep 1–7 AM, no completed Long Rest. No active concentration or condition. Black cloak, headcloth, blackened steel lower-face mask, reinforced gauntlets, black studded leather, black boots; original weapons and equipment retained, previous worn armour disposition unspecified. Maintenance kit. Original curved black glass shard safely pocketed, second linen-wrapped fragment from examination room, black liquid vial carried (13 drops used, remaining volume and resealing unspecified).
+23794CP +25000 advance +30000 balance/bonus -5000 gift -10000 training/personal allocation -5000 headquarters allocation -8500 outfit -800 arrows -200 maintenance =49294CP. Contract paid 550GP total. Headquarters designated, legal tenure and improvements unconfirmed; 50GP allocated, spending unknown. Dark Palm's personal funds not established.
+Older snapshots below are historical.
 
 Human Ranger 3 (Gloom Stalker). D&D 2024. Background: Wayfarer.
 Player-confirmed: grew up alone in poverty among society's lowest; knows no comfortable life. Learned some magic in the past. No teacher, place, motive or further history established. Uses a bow and light, fast sword. At creation he had never seen a strange entity; Day 3 supernatural encounters are recorded in state/current.md.
