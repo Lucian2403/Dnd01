@@ -1,13 +1,9 @@
 # Live money and resource ledger
 
-## Current balance and contract (2026-11-24)
-**737GP9SP4CP** (73794CP). 1GP=10SP=100CP; Veyran gold crowns confirmed same denomination as GP.
-| Transaction | Change CP | Balance CP |
-|---|---:|---:|
-| Quarry checkpoint after Yasin return | — | 23794 |
-| Vane: both counted pouches (80+170GP) | +25000 | 48794 |
-Halvar contract fully paid550GP: advance250, final base250 and live bonus50 collected. Final transaction +30000CP from48794CP to78794CP. No outstanding fee.
-HP25/25, AC15, slots3/3, Lucky1/2, Mark2/2, Dreadful2/2, Inspiration1, HD3d10, 16arrows, two full skins. Black mirror safely pocketed. No intervening rest or resource charge. All sections below describe historical transactions and old stops.
+## Current balance and contract (2026-12-18)
+23794CP +25000 advance +30000 balance/bonus -5000 gift -10000 training/personal allocation -5000 headquarters allocation -8500 outfit -800 arrows -200 maintenance =49294CP. Contract paid 550GP total. Headquarters designated, legal tenure and improvements unconfirmed; 50GP allocated, spending unknown. Dark Palm's personal funds not established.
+492GP9SP4CP (49294CP), HP25/25, AC15, slots3/3, Lucky1/2, free Hunter's Mark2/2, Dreadful Strike2/2, Heroic Inspiration1, HD3d10 unspent, 36 arrows. Drinking water and ale skins partly consumed; exact amounts unknown. Six hours sleep 1–7 AM, no completed Long Rest. No active concentration or condition. Black cloak, headcloth, blackened steel lower-face mask, reinforced gauntlets, black studded leather, black boots; original weapons and equipment retained, previous worn armour disposition unspecified. Maintenance kit. Original curved black glass shard safely pocketed, second linen-wrapped fragment from examination room, black liquid vial carried (13 drops used, remaining volume and resealing unspecified).
+All following balances are historical.
 
 ## Historical checkpoint: Vane offer — no transaction yet (recorded 2026-11-24)
 - **Last confirmed carried cash: 237GP9SP4CP (23794CP).** No later purchase or collected new payment reported; old current balance remains until a new player action.
