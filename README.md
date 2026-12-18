@@ -2,7 +2,7 @@
 Lucio's desert-city campaign. Human Ranger 3, Gloom Stalker; D&D 2024 baseline plus established custom shadow powers. This repository is separate from The-Pall.
 
 ## Start or resume
-Start with **[CONTINUE.md](CONTINUE.md)** or the **[latest 2026-11-24 checkpoint](checkpoints/2026-11-24-halvar-advance-paid.md)**. Paused at Vane's dye-house after advance paid; live-capture bonus offered, reply pending.
+Start with **[CONTINUE.md](CONTINUE.md)** or **[latest checkpoint](checkpoints/2026-12-18-dyehouse-noon-orders.md)**. Paused at 11:35 AM in dye-house headquarters after orders to Dark Palm and Marren; neither departed. Await Lucio action.
 
 1. [Standing agent instructions](AGENTS.md).
 2. [DM operating requirements and before-scene check](rules/dm-operating.md).
@@ -12,7 +12,7 @@ Start with **[CONTINUE.md](CONTINUE.md)** or the **[latest 2026-11-24 checkpoint
 
 ## History
 - [Session006: Vane's testimony, black mirror, Edrin and Halvar advance](sessions/006-vane-halvar-advance.md).
-- [Current checkpoint: live capture offer](checkpoints/2026-11-24-halvar-advance-paid.md).
+- [Historical checkpoint: live capture offer](checkpoints/2026-11-24-halvar-advance-paid.md).
 - [Latest dye-house: Tariq destroyed, Vane and Halvar contract offered](checkpoints/2026-11-24-dyehouse-vane-halvar.md) (earlier player report; historical stop).
 - [Prior quarry checkpoint after Adil's destruction](checkpoints/2026-11-23-quarry-after-adil.md) (historical stop).
 - [Older cases and open matters](state/open-threads.md).
@@ -26,4 +26,4 @@ Start with **[CONTINUE.md](CONTINUE.md)** or the **[latest 2026-11-24 checkpoint
 ## Authority and saving
 Latest explicit player corrections govern. state/current.md controls live resume; historical snapshots never reset it. Changes to money, powers, witness knowledge and accepted revisions must be reconciled across current files.
 No automatic background saving or automatic enforcement is promised: instructions must be loaded and applied; report successful saves only after repository writes succeed. All repository files are owner-readable, including any planning notes.
-Last consistency update: 2026-11-24. Current stop, cash, testimony and proposed bonus reconciled; prior checkpoints preserved.
+Last consistency update: 2026-12-18. Current stop, resources, orders and resume pointers reconciled; prior history preserved.
